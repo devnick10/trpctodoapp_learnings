@@ -1,15 +1,25 @@
-# trpctodo
+# 🧪 tRPC Todo API — Learning Project
 
-To install dependencies:
+This is a **learning-focused backend project** built to understand how **tRPC works without REST**, using **Node.js + Yarn**, **MongoDB**, and **TypeScript**.
 
-```bash
-bun install
-```
+The goal of this project is to:
+- Learn **tRPC fundamentals**
+- Understand **type-safe APIs**
+- Integrate **Mongoose with TypeScript**
+- Implement **JWT-based authentication**
+- Test tRPC APIs without traditional REST routes
 
-To run:
+---
 
-```bash
-bun run index.ts
-```
+## 🚀 Tech Stack
 
-This project was created using `bun init` in bun v1.2.18. [Bun](https://bun.sh) is a fast all-in-one JavaScript runtime.
+- **Runtime:** Node.js
+- **Package Manager:** Yarn
+- **API Framework:** tRPC (standalone adapter)
+- **Database:** MongoDB
+- **ODM:** Mongoose
+- **Authentication:** JWT
+- **Validation:** Zod
+- **Language:** TypeScript
+
+---
