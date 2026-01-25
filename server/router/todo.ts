@@ -2,6 +2,7 @@ import { TRPCError } from "@trpc/server";
 import { isLoggedIn } from "../middlewares/isLoggedIn";
 import { createTodoSchema, deleteTodoSchema } from "../schema";
 import { publicProcedure, router } from "../trpc";
+import { ITodo } from "../db/db";
 
 export const todoRouter = router({
     createTodo: publicProcedure
@@ -37,9 +38,9 @@ export const todoRouter = router({
         .use(isLoggedIn)
         .query(async ({ ctx }) => {
             const todos = await ctx.db.Todo.find({ userId: ctx.userId })
-            
+
             return {
-                data: todos || []
+                todos: todos || []
             }
         })
 });

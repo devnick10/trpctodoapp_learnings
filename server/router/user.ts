@@ -55,9 +55,12 @@ export const userRouter = router({
     me: publicProcedure
         .use(isLoggedIn)
         .query(async (opts) => {
-            if(!opts.ctx.user){
-                throw new TRPCError({code:"UNAUTHORIZED"});
+            if (!opts.ctx.user) {
+                throw new TRPCError({ code: "UNAUTHORIZED" });
             }
-            return opts.ctx.user;
+            return {
+                id: opts.ctx.user.id,
+                email: opts.ctx.user.email,
+            };
         })
 });
